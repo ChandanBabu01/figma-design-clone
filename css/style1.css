@@ -1,0 +1,112 @@
+.header-outer{
+
+  /* height: 50%; */
+  /* background: #000; */
+  background-image: url(bg2.jpg);
+  background-size: 100% 50% ;
+  position: relative;
+  overflow: hidden;
+  /* border: 2px solid; */
+}
+.triang{
+  height: 10%;
+  width: 300px;
+  /* border: 2px solid; */
+  position: absolute;
+  right: -40px;
+  bottom: -30px;;
+  background: #fff;
+  transform: rotate(-33deg);
+}
+
+.triang1{
+ 
+  position: absolute;
+
+  left: 0px;
+  background: #fff;
+  transform: rotate(128deg);
+}
+
+
+.contant-outer{
+  position: absolute;
+  top: 50px;
+  /* bottom: 10px; */
+}
+.search{
+  /* width: 1vw; */
+  
+  height: 60px;
+  background: #fff;
+  position: absolute;
+  bottom: 20%;
+  left: 8%;
+  box-shadow: 0px 1px 2px 0.5px rgba(145, 141, 141, 0.418);
+}
+.sbox{
+  /* border: 2px solid; */
+  width: 30%;
+  height: 80%;
+}
+@media(max-width:426px){
+  .triang{
+    display: none;
+  }
+  .header-outer{
+    display: none;
+  }
+  .search{
+    height: 200px ;
+    gap: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    /* bottom: 10px; */
+    top: 550px;
+    flex-direction: column;
+   
+  }
+   .sbox{
+      width: 100%;
+    }
+}
+
+
+
+@media(max-width: 1024px) {
+  .search{
+    /* display: none; */
+    width: 65%;
+  }
+}
+
+
+    body {
+      position: relative;
+      height: 100%;
+    }
+
+    body {
+      background: white;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    }
+
+    .swiper {
+      width:20%;
+      height: 20%;
+      
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
